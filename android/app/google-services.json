@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "86552160320",
+    "project_id": "oliva-student-app",
+    "storage_bucket": "oliva-student-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:86552160320:android:8eb6f7ae5b9da1e3fc57a5",
+        "android_client_info": {
+          "package_name": "com.example.labact3"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDkaMwH-l9bJTWnBK7498P8c4QFLBQ_a5g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
